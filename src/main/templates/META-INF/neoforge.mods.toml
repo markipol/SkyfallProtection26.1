@@ -44,7 +44,7 @@ A mod that can both prevent fatal fall damage for players, and also warp players
 world.
 Both can be turned on or off via the Mod Config menu.
 '''
-
+logoFile="assets/skyblockfallprotection/logo.png"
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
 #[[mixins]]
 #config="${mod_id}.mixins.json"
@@ -75,7 +75,7 @@ Both can be turned on or off via the Mod Config menu.
     # Side this dependency is applied on - BOTH, CLIENT, or SERVER
     side="BOTH"
 
-# Here's another dependency
+
 [[dependencies.${mod_id}]]
     modId="minecraft"
     type="required"
@@ -84,8 +84,3 @@ Both can be turned on or off via the Mod Config menu.
     ordering="NONE"
     side="BOTH"
 
-# Features are specific properties of the game environment, that you may want to declare you require. This example declares
-# that your mod requires GL version 3.2 or higher. Other features will be added. They are side aware so declaring this won't
-# stop your mod loading on the server for example.
-#[features.${mod_id}]
-#openGLVersion="[3.2,)"
