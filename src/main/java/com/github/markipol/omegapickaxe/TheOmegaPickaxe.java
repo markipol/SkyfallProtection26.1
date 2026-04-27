@@ -1,5 +1,9 @@
 package com.github.markipol.omegapickaxe;
 
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.damagesource.DamageType;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.player.Player;
 import net.neoforged.neoforge.event.entity.living.LivingDamageEvent;
 import org.slf4j.Logger;
 
@@ -117,6 +121,23 @@ public class TheOmegaPickaxe {
     }
     @SubscribeEvent
     public void onLivingDamageEvent(LivingDamageEvent.Pre event){
-        LOGGER.info("Ouchies ☹️");
+
+        Entity entity = event.getEntity();
+        if (entity instanceof Player){
+            String msdId = event.getSource().type().msgId();
+            if (msdId.equals("fall")) {
+                
+                float health = ((Player) entity).getHealth();
+                float originalDamage = event.getOriginalDamage();
+                if (health < originalDamage) {
+                    event.setNewDamage(health - 1);
+                }
+            }
+            else if (msdId.equals("outOfWorld")){
+                entity.teleportTo(entity.getX(),318,entity.getZ());
+                event.setNewDamage(0);
+            }
+        }
     }
+
 }
