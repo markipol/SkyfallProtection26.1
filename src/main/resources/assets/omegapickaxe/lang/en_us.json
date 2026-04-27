@@ -1,0 +1,13 @@
+{
+  "itemGroup.omegapickaxe": "Example Mod Tab",
+  "block.omegapickaxe.example_block": "Example Block",
+  "item.omegapickaxe.example_item": "Example Item",
+
+  "omegapickaxe.configuration.title": "The Omega Pickaxe Configs",
+  "omegapickaxe.configuration.section.omegapickaxe.common.toml": "The Omega Pickaxe Configs",
+  "omegapickaxe.configuration.section.omegapickaxe.common.toml.title": "The Omega Pickaxe Configs",
+  "omegapickaxe.configuration.items": "Item List",
+  "omegapickaxe.configuration.logDirtBlock": "Log Dirt Block",
+  "omegapickaxe.configuration.magicNumberIntroduction": "Magic Number Text",
+  "omegapickaxe.configuration.magicNumber": "Magic Number"
+}
