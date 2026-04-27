@@ -40,7 +40,9 @@ authors="markipol"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-An Omega Pickaxe that mines 3x3 and also comes with Mending on by default.
+A mod that can both prevent fatal fall damage for players, and also warp players to Y = 318 when falling out of the
+world.
+Both can be turned on or off via the Mod Config menu.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.

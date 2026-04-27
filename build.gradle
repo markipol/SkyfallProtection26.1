@@ -30,6 +30,16 @@ repositories {
     exclusiveContent {
         forRepository {
             maven {
+                url "https://cursemaven.com"
+            }
+        }
+        filter {
+            includeGroup "curse.maven"
+        }
+    }
+    exclusiveContent {
+        forRepository {
+            maven {
                 name = "Modrinth"
                 url = "https://api.modrinth.com/maven"
             }
@@ -156,7 +166,7 @@ dependencies {
     // For more info:
     // http://www.gradle.org/docs/current/userguide/artifact_dependencies_tutorial.html
     // http://www.gradle.org/docs/current/userguide/dependency_management.html
-    implementation ("maven.modrinth:pause-music-on-pause:2.0.0")
+    localRuntime ("maven.modrinth:pause-music-on-pause:2.0.0")
     // from modrinth maven guide
     // Get version `1.19.4-2.4.13` of `moonlight` for Forge mod loader
     //modImplementation "maven.modrinth:moonlight:1.19.4-2.4.13-forge"
@@ -164,7 +174,11 @@ dependencies {
 // You can also put several filters into the list:
 // Get version `3.0.9` of `physicsmod` for Fabric 1.20.2
     //modImplementation "maven.modrinth:physicsmod:3.0.9-fabric,1.20.2"
-    implementation ("maven.modrinth:mouse-tweaks:26.1-2.31-neoforge")
+    localRuntime ("maven.modrinth:mouse-tweaks:26.1-2.31-neoforge")
+    // curse maven
+    // curse.maven:<descriptor>-<projectid>:<fileids>
+    localRuntime ("curse.maven:configured-457570:7820636")
+    localRuntime("maven.modrinth:appleskin:3.0.9+mc26.1")
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

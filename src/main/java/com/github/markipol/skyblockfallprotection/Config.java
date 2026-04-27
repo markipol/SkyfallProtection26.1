@@ -1,4 +1,4 @@
-package com.github.markipol.omegapickaxe;
+package com.github.markipol.skyblockfallprotection;
 
 import java.util.List;
 import java.util.Set;
@@ -16,7 +16,12 @@ import net.neoforged.neoforge.common.ModConfigSpec;
 // Demonstrates how to use Neo's config APIs
 public class Config {
     private static final ModConfigSpec.Builder BUILDER = new ModConfigSpec.Builder();
-
+    public static final ModConfigSpec.BooleanValue VOID_WARP = BUILDER
+            .comment("Whether to teleport entities from the bottom of the world to the top when falling out of the world")
+            .define("voidWarp", true);
+    public static final ModConfigSpec.BooleanValue PREVENT_FATAL_FALL_DAMAGE = BUILDER
+            .comment("Prevent fatal fall damage, leaving players on half a heart minimum")
+            .define("preventFatalFallDamage", true);
     public static final ModConfigSpec.BooleanValue LOG_DIRT_BLOCK = BUILDER
             .comment("Whether to log the dirt block on common setup")
             .define("logDirtBlock", true);
