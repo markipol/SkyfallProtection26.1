@@ -22,4 +22,5 @@ public class SkyblockFallProtectionClient {
         container.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);
     }
 
+
 }
